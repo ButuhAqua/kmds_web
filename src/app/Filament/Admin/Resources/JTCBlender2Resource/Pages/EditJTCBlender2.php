@@ -1,0 +1,19 @@
+<?php
+
+namespace App\Filament\Admin\Resources\JTCBlender2Resource\Pages;
+
+use App\Filament\Admin\Resources\JTCBlender2Resource;
+use Filament\Actions;
+use Filament\Resources\Pages\EditRecord;
+
+class EditJTCBlender2 extends EditRecord
+{
+    protected static string $resource = JTCBlender2Resource::class;
+
+    protected function getHeaderActions(): array
+    {
+        return [
+            Actions\DeleteAction::make(),
+        ];
+    }
+}

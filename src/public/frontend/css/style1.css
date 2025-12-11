@@ -1,0 +1,97 @@
+.section1{
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+.slider1{
+    width: 374px;
+    height: 372px;
+    border-radius: 10px;
+    overflow: hidden;
+    
+}
+.slide1{
+    width: 500%;
+    height: 372px;
+    display: flex;
+    
+}
+.slide-input{
+    display: none;
+}
+.st{
+    width: 20%;
+    transition: 2s;
+}
+.st-img{
+    width: 374px;
+    height: 372px;
+}
+
+.nav-m{
+    position: absolute;
+    width: 374px;
+    margin-top: -40%;
+    justify-content: center;
+    display: flex;
+}
+.m-btn{
+    border: 2px solid #23e3c2;
+    padding: 5px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 1s;
+}
+.m-btn:not(:last-child){
+    margin-right: 30px;
+}
+.m-btn:hover{
+    background-color: #23e3c2;
+}
+#radio1:checked ~.first{
+    margin-left: 0;
+}
+#radio2:checked ~.first{
+    margin-left: -20%;
+}
+#radio3:checked ~.first{
+    margin-left: -40%;
+}
+#radio4:checked ~.first{
+    margin-left: -60%;
+}
+
+.nav-auto{
+    position: absolute;
+    width: 374px;
+    margin-top: 90px;
+    display: flex;
+    justify-content: center;
+}
+.nav-auto-div{
+    border: 2px solid #23e3c2;
+    padding: 5px;
+    border-radius: 10px;
+    transition: 1s;
+}
+.nav-auto div:not(:last-child){
+    margin-right: 30px;
+    justify-content: center;
+}
+#radio1:checked ~ .nav-auto .a-b1{
+    background-color: #23e3c2;
+}
+#radio2:checked ~ .nav-auto .a-b2{
+    background-color: #23e3c2;
+}
+#radio3:checked ~ .nav-auto .a-b3{
+    background-color: #23e3c2;
+}
+#radio4:checked ~ .nav-auto .a-b4{
+    background-color: #23e3c2;
+}
+
